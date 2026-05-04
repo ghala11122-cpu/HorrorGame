@@ -14,6 +14,7 @@ public class playercontrol : MonoBehaviour
 
     {
 
+
         float x = Input.GetAxis("Horizontal");
 
         float z = Input.GetAxis("Vertical");
